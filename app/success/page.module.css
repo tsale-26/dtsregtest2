@@ -1,0 +1,220 @@
+/* =========================================================
+   app/success/page.module.css — DTS26 Success Page
+   ========================================================= */
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  position: relative;
+  overflow: hidden;
+  padding: 40px 24px;
+}
+
+/* ── Grid bg ─────────────────────────────────────────────── */
+.gridBg {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(253, 184, 19, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(253, 184, 19, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: gridMove 10s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Radial glow ─────────────────────────────────────────── */
+.glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(253,184,19,0.08) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 1;
+  animation: fadeIn 1.5s ease both;
+}
+
+/* ── Content ─────────────────────────────────────────────── */
+.content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+  max-width: 600px;
+}
+
+/* ── Check ring ──────────────────────────────────────────── */
+.checkRing {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid var(--color-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(253,184,19,0.06);
+  box-shadow:
+    0 0 0 8px rgba(253,184,19,0.06),
+    0 0 40px rgba(253,184,19,0.15);
+  animation: checkPop 0.6s 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.checkIcon {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+/* ── Logo ────────────────────────────────────────────────── */
+.logoWrap {
+  animation: logoReveal 0.8s 0.1s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.logoImg {
+  height: 80px;
+  width: auto;
+  filter: drop-shadow(0 0 20px var(--color-gold-glow));
+}
+
+/* ── Text ────────────────────────────────────────────────── */
+.textWrap {
+  animation: fadeInUp 0.8s 0.6s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.tagline {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-cyber);
+  margin-bottom: 16px;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.headingAccent {
+  color: var(--color-gold);
+}
+
+.sub {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* ── Divider line ────────────────────────────────────────── */
+.line {
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold-glow), transparent);
+  animation: fadeIn 1s 0.8s both;
+}
+
+/* ── Details card ────────────────────────────────────────── */
+.detailCard {
+  background: rgba(13, 22, 40, 0.7);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  backdrop-filter: blur(24px);
+  padding: 28px 36px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+  animation: fadeInUp 0.8s 0.8s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.detailRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.detailDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-gold);
+  flex-shrink: 0;
+}
+
+.detailDot.cyber { background: var(--color-cyber); }
+
+/* ── Return button ───────────────────────────────────────── */
+.btnWrap {
+  animation: fadeInUp 0.8s 1s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.returnBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 40px;
+  background: transparent;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--trans-base);
+  box-shadow: 0 0 12px rgba(253,184,19,0.1);
+}
+
+.returnBtn:hover {
+  background: var(--color-gold);
+  color: var(--color-bg);
+  box-shadow: 0 0 24px var(--color-gold-glow);
+  text-decoration: none;
+}
+
+/* ── Corner decorations ──────────────────────────────────── */
+.cornerTL, .cornerBR {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.cornerTL {
+  top: 24px; left: 24px;
+  width: 64px; height: 64px;
+  border-top: 2px solid var(--color-gold);
+  border-left: 2px solid var(--color-gold);
+  opacity: 0.25;
+}
+
+.cornerBR {
+  bottom: 24px; right: 24px;
+  width: 64px; height: 64px;
+  border-bottom: 2px solid var(--color-cyber);
+  border-right: 2px solid var(--color-cyber);
+  opacity: 0.25;
+}
+
+@media (max-width: 480px) {
+  .detailCard { padding: 20px; }
+  .cornerTL, .cornerBR { display: none; }
+}

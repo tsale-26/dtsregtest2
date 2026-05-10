@@ -1,0 +1,314 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./app/page.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+/* =========================================================
+   app/page.module.css — DTS26 Landing Page
+   ========================================================= */
+
+.page_wrapper__aKzfL {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--color-bg);
+}
+
+/* ── Animated grid background ────────────────────────────── */
+.page_gridBg__z8Qc9 {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(253, 184, 19, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(253, 184, 19, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: page_gridMove___SVvs 8s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Hero image overlay ──────────────────────────────────── */
+.page_heroBg__HTEGI {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.page_heroBg__HTEGI img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.07;
+  filter: grayscale(40%) brightness(0.8);
+}
+
+/* ── Radial vignette ─────────────────────────────────────── */
+.page_vignette__6KMWX {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 80% 70% at 50% 50%,
+    transparent 30%,
+    rgba(11, 17, 32, 0.7) 70%,
+    var(--color-bg) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* ── Scanline effect ─────────────────────────────────────── */
+.page_scanline__qZ6_R {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-cyber) 50%,
+    transparent 100%
+  );
+  opacity: 0.25;
+  animation: page_scanline__qZ6_R 6s linear infinite;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ── Floating particles ──────────────────────────────────── */
+.page_particles__W9c7R {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.page_particle__6ekeb {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: var(--color-gold);
+  border-radius: 50%;
+  animation: page_particleFloat__FzIat var(--dur, 4s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  opacity: 0.5;
+}
+
+/* ── Content ─────────────────────────────────────────────── */
+.page_content___38fW {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  text-align: center;
+  padding: 40px 24px;
+}
+
+/* ── Logo ────────────────────────────────────────────────── */
+.page_logoWrap__nsa2_ {
+  animation: page_logoReveal__YtNwy 1s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.page_logoImg__M4e1C {
+  width: auto;
+  height: 100px;
+  filter: drop-shadow(0 0 24px var(--color-gold-glow));
+  transition: filter var(--trans-base);
+}
+
+.page_logoImg__M4e1C:hover {
+  filter: drop-shadow(0 0 40px var(--color-gold-glow)) drop-shadow(0 0 80px rgba(253,184,19,0.2));
+}
+
+/* ── Hero text ───────────────────────────────────────────── */
+.page_headline__b1Dvh {
+  animation: page_fadeInUp__7IOrd 0.8s 0.3s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.page_eyebrow__yxIK8 {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--color-cyber);
+  margin-bottom: 16px;
+  opacity: 0.9;
+}
+
+.page_title__po7na {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+}
+
+.page_titleAccent__uqNm0 {
+  display: block;
+  background: linear-gradient(135deg, var(--color-gold) 0%, #FFD760 50%, var(--color-gold) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: page_shimmer__G1aXL 3s linear infinite;
+}
+
+.page_subtitle__YBgxm {
+  margin-top: 16px;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ── Event meta pills ────────────────────────────────────── */
+.page_metaRow__2S_ht {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  animation: page_fadeInUp__7IOrd 0.8s 0.5s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.page_metaPill__SJtwI {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  transition: border-color var(--trans-base), color var(--trans-base);
+}
+
+.page_metaPill__SJtwI:hover {
+  border-color: var(--color-gold-glow);
+  color: var(--color-text);
+}
+
+.page_metaIcon__m9xaN {
+  font-size: 0.9rem;
+}
+
+/* ── CTA Button ──────────────────────────────────────────── */
+.page_ctaWrap__9w8M_ {
+  animation: page_fadeInUp__7IOrd 0.8s 0.65s cubic-bezier(0.16,1,0.3,1) both;
+}
+
+.page_ctaBtn__Q_Mcf {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 48px;
+  background: linear-gradient(135deg, var(--color-gold) 0%, #FFD060 100%);
+  color: var(--color-bg);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform var(--trans-base), filter var(--trans-base);
+  animation: page_goldPulse__TDIr2 2.5s ease-in-out infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.page_ctaBtn__Q_Mcf::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity var(--trans-fast);
+}
+
+.page_ctaBtn__Q_Mcf:hover {
+  transform: translateY(-3px) scale(1.03);
+  filter: brightness(1.1);
+  color: var(--color-bg);
+  text-decoration: none;
+}
+
+.page_ctaBtn__Q_Mcf:hover::before {
+  opacity: 1;
+}
+
+.page_ctaArrow__orO_3 {
+  transition: transform var(--trans-base);
+  font-size: 1.1rem;
+}
+
+.page_ctaBtn__Q_Mcf:hover .page_ctaArrow__orO_3 {
+  transform: translateX(5px);
+}
+
+/* ── Corner decorations ──────────────────────────────────── */
+.page_cornerDecor__K_9w8 {
+  position: absolute;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.page_cornerTL__LweEs {
+  top: 24px;
+  left: 24px;
+  width: 80px;
+  height: 80px;
+  border-top: 2px solid var(--color-gold);
+  border-left: 2px solid var(--color-gold);
+  opacity: 0.3;
+}
+
+.page_cornerBR__CkJ85 {
+  bottom: 24px;
+  right: 24px;
+  width: 80px;
+  height: 80px;
+  border-bottom: 2px solid var(--color-cyber);
+  border-right: 2px solid var(--color-cyber);
+  opacity: 0.3;
+}
+
+/* ── Footer ──────────────────────────────────────────────── */
+.page_footer__F3MD0 {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  white-space: nowrap;
+}
+
+/* ─── Responsive ─────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .page_cornerTL__LweEs, .page_cornerBR__CkJ85 { display: none; }
+  .page_ctaBtn__Q_Mcf { padding: 16px 32px; font-size: 0.85rem; }
+  .page_metaPill__SJtwI { font-size: 0.75rem; padding: 6px 12px; }
+}
+
